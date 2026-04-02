@@ -1,0 +1,11 @@
+@import "tailwindcss";
+body {
+  background-color: #1a1a1a;
+  color: white; /* optional, text visible rahe */
+  margin: 0;
+  padding: 0;
+}
+#tasklist::-webkit-scrollbar{
+  display: none;
+  
+}
